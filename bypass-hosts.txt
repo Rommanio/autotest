@@ -1,11 +1,11 @@
 176.118.197.101
-178.134.1.158
 183.giatvcdn.com
 185.23.80.23
 23.237.104.106
 31.148.48.15
 45.145.32.13
 46.32.176.50
+58.147.140.106
 85.237.89.160
 93.84.115.174
 9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com
@@ -32,6 +32,7 @@ dash4.antik.sk
 donmedia.bonus-tv.ru
 dzkyvlfyge.erbvr.com
 edge02.cdn.omxx.net
+france24.lls.pbs.org
 freem3u.xyz
 jmp2.uk
 lds-timeline-rakuten.amagi.tv
